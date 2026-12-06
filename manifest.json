@@ -1,0 +1,6 @@
+{
+  "id": "raunaq.svg-attachments",
+  "name": "SVG attachments",
+  "apiVersion": 1,
+  "description": "Draws attached .svg files inline in messages and the composer, instead of as a file card."
+}
