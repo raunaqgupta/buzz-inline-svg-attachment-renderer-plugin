@@ -1,4 +1,4 @@
-// SVG attachments: draws an attached .svg file inline instead of a file card.
+// Inline SVG attachment renderer: draws an attached .svg file inline instead of a file card.
 //
 // The SVG is fetched, checked to be an <svg> document, and shown through an
 // <img> from a blob URL. An SVG drawn as an image runs no scripts and loads
@@ -248,7 +248,7 @@ export function apply(ctx) {
 
   ctx.conversation.registerAttachment({
     id: "svg",
-    title: "SVG attachments",
+    title: "Inline SVG attachment renderer",
     matches: isSvg,
     order: -10,
     component: SvgAttachment,

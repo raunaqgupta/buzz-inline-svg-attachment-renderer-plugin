@@ -1,4 +1,4 @@
-# SVG attachments (Buzz plugin)
+# Inline SVG attachment renderer (Buzz plugin)
 
 Draws attached `.svg` files inline in Buzz messages (and as a thumbnail in the composer) instead of a generic file card. Click one to open a larger view with light, dark and transparent backdrops.
 
